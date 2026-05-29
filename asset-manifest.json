@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/classes/static/css/main.934caf42.css",
+    "main.js": "/classes/static/js/main.04055d9f.js",
+    "static/js/453.5abfda13.chunk.js": "/classes/static/js/453.5abfda13.chunk.js",
+    "static/media/logo.png": "/classes/static/media/logo.a4b0c0cd29bfbff03855.png",
+    "static/media/b2.png": "/classes/static/media/b2.e20430035de9bad903c1.png",
+    "static/media/front.jpg": "/classes/static/media/front.d408f13b1bb17a2950a7.jpg",
+    "static/media/team1.jpg": "/classes/static/media/team1.8b67723138ad7558b368.jpg",
+    "static/media/team3.jpg": "/classes/static/media/team3.f614ea87054d6bea8536.jpg",
+    "static/media/ml.jpg": "/classes/static/media/ml.ecc83648b8a7e581936a.jpg",
+    "static/media/team2.jpg": "/classes/static/media/team2.e48f1ed3dd65d091fb22.jpg",
+    "static/media/background.jpg": "/classes/static/media/background.41ef75bde63b70f47224.jpg",
+    "static/media/cloud.jpg": "/classes/static/media/cloud.bbc34722d965a15a600f.jpg",
+    "static/media/fullstack.jpg": "/classes/static/media/fullstack.e21e0e47982a1652cc28.jpg",
+    "static/media/f.jpg": "/classes/static/media/f.831b906b5ee12ed7dd66.jpg",
+    "static/media/python.jpg": "/classes/static/media/python.0782ac1979751d7a1ff5.jpg",
+    "static/media/images.jpeg": "/classes/static/media/images.9afdb2611259c524a16d.jpeg",
+    "static/media/web.jpeg": "/classes/static/media/web.65b1989cdcb87aed3665.jpeg",
+    "index.html": "/classes/index.html",
+    "main.934caf42.css.map": "/classes/static/css/main.934caf42.css.map",
+    "main.04055d9f.js.map": "/classes/static/js/main.04055d9f.js.map",
+    "453.5abfda13.chunk.js.map": "/classes/static/js/453.5abfda13.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.934caf42.css",
+    "static/js/main.04055d9f.js"
+  ]
+}
